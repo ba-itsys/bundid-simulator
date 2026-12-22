@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.1.8](https://github.com/ba-itsys/bundid-simulator/compare/v1.1.7...v1.1.8) (2026-12-22)
+
+
+### Dependencies
+
+* **deps:** bump org.springframework.boot:spring-boot-starter-parent ([6ff4ef9](https://github.com/ba-itsys/bundid-simulator/commit/6ff4ef9434cb33ef19819d5358dd60de7371ebeb))
+
 ## [1.1.7](https://github.com/ba-itsys/bundid-simulator/compare/v1.1.6...v1.1.7) (2026-11-24)
 
 
